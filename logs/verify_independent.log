@@ -1,0 +1,5 @@
+[ 0.00s] Independent auditor started (PySAT=True, OR-Tools=True).
+[ 0.00s] Audited 12 witnesses: all valid linear spaces, n-colourings, and clique-union duals.
+[ 0.29s] Certified fixed-extension impossibility for all 4 Theorem 3(2) obstructions (m=6,8,10,12; exact stdlib solver + OR-Tools=True + Glucose4(m<=8)=True).
+[ 0.33s] Independent fresh mixed-size checks passed: 60 Theorem 3(1) (g_a<=1, k=m-1) + 60 Theorem 1 (k=m+t) instances.
+[ 0.33s] All independent positive and negative controls behaved as required.

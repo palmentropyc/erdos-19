@@ -1,0 +1,7 @@
+[ 0.00s] Starting constructive verification of Theorems 1, 2, and 3.
+[ 0.00s] Exhaustive m=3 (k=2,3,4, all g_a<=1 anchorings): 132 spaces passed.
+[ 0.00s] Structured geometric cases (n=15 frontier, Fano m=7, AG(2,3) m=9 t=8 |L0|=13>m) passed.
+[ 0.03s] Engineered Theorem 2 Subcase 2b stress tests passed (183 instances hit r>=1).
+[ 0.07s] Theorem 1 stress tests passed: 240 instances (|L0|>m exercised 1 times).
+[ 0.08s] Theorem 3(2) infinite obstruction family verified for all even m = 6..20.
+[ 0.08s] All 3 negative controls rejected for the exact expected reasons.
