@@ -1,3 +1,5 @@
+**Main consequence.** Varadarajan's long-line conjecture ($k \ge m - 1$) holds if each point of the long line is on at most one other line of size $\ge 3$; this includes $15$ points with a $7$-line, the first open size.
+
 ### Statement
 
 Erdős Problem #19 (the Erdős–Faber–Lovász conjecture) asks whether any edge-disjoint union $G$ of $n$ copies of $K_n$ has $\chi(G) = n$. Equivalently (Lemma 0), $\mathrm{EFL}(n)$ holds iff every finite linear space $S = (V, \mathcal{L})$ on $n$ points has chromatic index $\chi'(S) \le n$.
@@ -12,11 +14,11 @@ B. Varadarajan (`10.5281/zenodo.24989186`, Dec 2026) conjectured (Conjecture 1.2
 
 ### Result
 
-All theorems below are proved by hand for all $n$ from Hall's marriage theorem alone (with self-contained proofs of Mendelsohn–Dulmage and König; no Borodin–Kostochka–Woodall and no computation):
+Proved by hand from Hall's marriage theorem alone (Mendelsohn–Dulmage and König are reproved):
 
 1. **Theorem 1 (Excess fixed-colouring extension, $t \ge 0$, $k \ge m + t$).** If $k \ge m + t$ ($m \ge 2, t \ge 0$) and $c : \mathcal{F} \cup \mathcal{B} \to E \cup R$ properly edge-colours $\mathcal{H}_{\mathrm{bf}}$ with disjoint palettes $|E| = m$, $|R| = t$ and $c(\mathcal{F}) \subseteq E$, then $c$ extends *unchanged* on $\mathcal{F} \cup \mathcal{B}$ to a proper $(k+m)$-colouring of $S$. Assuming $\mathrm{EFL}(m)$, $\chi'(S) \le k + m$ whenever $k \ge m + \chi'(\mathcal{R})$ ($\mathcal{R}$ the anchor-clashing blocks of an $m$-colouring of $S_Q$, so $\chi'(\mathcal{R}) \le \sum_{a \in L} \max(0, g_a - 1)$), with no assumption on $d(q)$.
 2. **Theorem 2 (Sharp threshold $k = m - 1$ when $\chi'(\mathcal{H}_{\mathrm{bf}}) \le m$).** For all $m \ge 3$ and $k = m - 1$, $\chi'(\mathcal{H}_{\mathrm{bf}}) \le m \implies \chi'(S) \le 2m - 1$. With Theorem 1 ($t = 0$), $\chi'(\mathcal{H}_{\mathrm{bf}}) \le m \implies \chi'(S) \le k + m$ for all $k \ge \max(2, m - 1)$.
-3. **Corollaries.** (i) *Conjecture 1.2 for $g_a \le 1$:* assuming $\mathrm{EFL}(m)$, $k \ge \max(2, m - 1)$ and $g_a \le 1$ give $\chi'(S) \le k + m$, removing condition (ii) from Varadarajan Theorem 3.7, lowering $k \ge m$ to $k \ge m - 1$, and generalizing `umthap`'s $n = 15, g_a = 0$ theorem to all $n$ and $g_a \le 1$. (ii) *Unconditional all-$n$ class:* for every $n \ge 4$, if $k \ge \lceil(n-1)/2\rceil$, $g_a \le 1$, free lines have size $2$, and big anchored lines have size $3$, then $\chi'(S) \le n$ unconditionally ($\chi'(K_m) \le m$). (iii) *Small-$m$ range:* Hindman's $\mathrm{EFL}(8)$ gives $\chi'(S) \le 15$ for all $15$-point spaces with a $7$-line and $g_a \le 1$; $\mathrm{EFL}(m)$ ($m \le 12$) covers $k \ge \max(n - 12, \lceil(n-1)/2\rceil)$ with $g_a \le 1$.
+3. **Corollaries.** (i) *Conjecture 1.2 for $g_a \le 1$:* assuming $\mathrm{EFL}(m)$, $k \ge \max(2, m - 1)$ and $g_a \le 1$ give $\chi'(S) \le k + m$, without condition (ii) of Varadarajan's Theorem 3.7 and with $k \ge m - 1$ for $k \ge m$; `umthap` is the case $n = 15, g_a = 0$. (ii) *Unconditional all-$n$ class:* for every $n \ge 4$, if $k \ge \lceil(n-1)/2\rceil$, $g_a \le 1$, free lines have size $2$, and big anchored lines have size $3$, then $\chi'(S) \le n$ unconditionally ($\chi'(K_m) \le m$). (iii) *Small-$m$ range:* Hindman's $\mathrm{EFL}(8)$ gives $\chi'(S) \le 15$ for all $15$-point spaces with a $7$-line and $g_a \le 1$; $\mathrm{EFL}(m)$ ($m \le 12$) covers $k \ge \max(n - 12, \lceil(n-1)/2\rceil)$ with $g_a \le 1$.
 4. **Theorem 3 (Sharpness at $k = m - 1$).** Put $b_{\mathrm{col}} = |c(\mathcal{B})|$. An $m$-colouring $c$ of $\mathcal{H}_{\mathrm{bf}}$ extends unchanged if $L_0 = \emptyset$ or $|L_0| + b_{\mathrm{col}} \le m - 1$ (automatic for $g_a \le 1$). Conversely, for every even $m \ge 6$ an explicit $(2m-1)$-point space with a proper $(m-1)$-colouring of $\mathcal{H}_{\mathrm{bf}}$ has $|L_0| = 1$, $b_{\mathrm{col}} = m - 1$ ($|L_0| + b_{\mathrm{col}} = m$) and no unchanged $(2m-1)$-extension, showing some recolouring of $c$ is necessary.
 
 ### Method
@@ -29,8 +31,8 @@ Run `./run_all.sh` (< 1 s, pure Python 3 stdlib; optional PySAT Glucose4 and OR-
 
 ### What is not ours
 
-Duality (Lemma 0), $S_Q$, Conjecture 1.2 (Varadarajan 2026), $\mathrm{EFL}(m)$ for $m \le 10$ (Hindman 1981) and $m \le 12$ (Romero–Alonso-Pecina 2014; Kirchweger–Peitl–Szeider 2023), and Hall/König/Mendelsohn–Dulmage theorems. Written by Google Gemini in Antigravity at Daniel Seijo's request; verified with Python scripts; not reviewed by a human mathematician.
+Duality (Lemma 0), $S_Q$, Conjecture 1.2 (Varadarajan 2026), $\mathrm{EFL}(m)$ for $m \le 10$ (Hindman 1981) and $m \le 12$ (Romero–Alonso-Pecina 2014; Kirchweger–Peitl–Szeider 2023), and Hall/König/Mendelsohn–Dulmage theorems. Written by Google Gemini in Antigravity at Daniel Seijo's request; not reviewed by a human mathematician.
 
 ### Status
 
-Partial result on Erdős Problem #19 (all-$n$ hand-proved theorems). Problem #19 and the $\chi'(\mathcal{H}_{\mathrm{bf}}) > m$ case of Conjecture 1.2 remain open.
+Partial result on Erdős Problem #19. Problem #19 and the $\chi'(\mathcal{H}_{\mathrm{bf}}) > m$ case of Conjecture 1.2 remain open.
